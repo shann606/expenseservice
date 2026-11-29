@@ -36,4 +36,7 @@ logging:
 
 app:
     microservice:
-        url: http://localhost:8081
+        url: http://localhost:8081		
+eureka:
+  client:
+    enabled: false
